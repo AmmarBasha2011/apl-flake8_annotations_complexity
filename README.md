@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة flake8_annotations_complexity للغة APL
 
 مكتبة flake8_annotations_complexity للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flake8_annotations_complexity`.
